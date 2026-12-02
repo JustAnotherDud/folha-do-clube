@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T17:14Z",
+ "gerado": "2026-12-02T00:06Z",
  "linhas": [
   {
    "posicao": 5,
@@ -1936,6 +1936,20 @@
   {
    "posicao": 1,
    "tipo": "Run",
+   "segmento": "Segmento duvidoso",
+   "url": "https://www.strava.com/segments/17018271",
+   "effort_url": "https://www.strava.com/segment_efforts/3383554897097239064",
+   "dist_km": 0.15,
+   "elev_m": 5,
+   "tempo": "0:21",
+   "data": "2025-07-24",
+   "atleta": "Xeira",
+   "cidade": "Sintra",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
    "segmento": "Série 400mts Universidade Católica",
    "url": "https://www.strava.com/segments/31468757",
    "effort_url": "https://www.strava.com/segment_efforts/3383200670900537880",
@@ -3499,20 +3513,6 @@
    "data": "2025-09-20",
    "atleta": "Xeira",
    "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 2,
-   "tipo": "Run",
-   "segmento": "Segmento duvidoso",
-   "url": "https://www.strava.com/segments/17018271",
-   "effort_url": "https://www.strava.com/segment_efforts/3383554897097239064",
-   "dist_km": 0.15,
-   "elev_m": 5,
-   "tempo": "0:21",
-   "data": "2025-07-24",
-   "atleta": "Xeira",
-   "cidade": "Sintra",
    "pais": "Portugal"
   },
   {
