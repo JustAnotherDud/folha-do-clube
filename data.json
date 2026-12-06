@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05T14:36Z",
+ "gerado": "2026-12-06T14:36Z",
  "linhas": [
   {
    "posicao": 5,
@@ -39,6 +39,20 @@
    "elev_m": 4,
    "tempo": "0:52",
    "data": "2025-04-13",
+   "atleta": "Carolina",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 8,
+   "tipo": "Run",
+   "segmento": "PSP - SCAL",
+   "url": "https://www.strava.com/segments/10787280",
+   "effort_url": "https://www.strava.com/segment_efforts/3564340905673167340",
+   "dist_km": 0.38,
+   "elev_m": 2,
+   "tempo": "1:50",
+   "data": "2026-12-05",
    "atleta": "Carolina",
    "cidade": "Santarém",
    "pais": "Portugal"
@@ -214,6 +228,34 @@
   {
    "posicao": 1,
    "tipo": "Run",
+   "segmento": "Sub. Saida Alcanhões",
+   "url": "https://www.strava.com/segments/10888439",
+   "effort_url": "https://www.strava.com/segment_efforts/3564324992351440950",
+   "dist_km": 0.57,
+   "elev_m": 12,
+   "tempo": "2:10",
+   "data": "2026-12-05",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Subida de Alcanhões",
+   "url": "https://www.strava.com/segments/10888433",
+   "effort_url": "https://www.strava.com/segment_efforts/3564324992349074486",
+   "dist_km": 0.31,
+   "elev_m": 19,
+   "tempo": "1:17",
+   "data": "2026-12-05",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
    "segmento": "Subida Feira de Santana",
    "url": "https://www.strava.com/segments/16487944",
    "effort_url": "https://www.strava.com/segment_efforts/3553466892787033070",
@@ -223,20 +265,6 @@
    "data": "2026-11-05",
    "atleta": "Xeira",
    "cidade": "Matosinhos",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 1,
-   "tipo": "Run",
-   "segmento": "Subida de Alcanhões",
-   "url": "https://www.strava.com/segments/10888433",
-   "effort_url": "https://www.strava.com/segment_efforts/3551936302931167452",
-   "dist_km": 0.31,
-   "elev_m": 19,
-   "tempo": "1:32",
-   "data": "2026-11-01",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
    "pais": "Portugal"
   },
   {
@@ -2384,20 +2412,6 @@
   {
    "posicao": 1,
    "tipo": "Run",
-   "segmento": "Segmento R. Vicente Pereira Bento",
-   "url": "https://www.strava.com/segments/22296020",
-   "effort_url": "https://www.strava.com/segment_efforts/3357452376377671886",
-   "dist_km": 0.27,
-   "elev_m": 8,
-   "tempo": "0:45",
-   "data": "2025-05-13",
-   "atleta": "Xeira",
-   "cidade": "Oeiras",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 1,
-   "tipo": "Run",
    "segmento": "Rua Sacrovir Moreira Climb",
    "url": "https://www.strava.com/segments/6719768",
    "effort_url": "https://www.strava.com/segment_efforts/3355639509586080222",
@@ -2830,34 +2844,6 @@
    "pais": "Portugal"
   },
   {
-   "posicao": 2,
-   "tipo": "Run",
-   "segmento": "Sub. Saida Alcanhões",
-   "url": "https://www.strava.com/segments/10888439",
-   "effort_url": "https://www.strava.com/segment_efforts/3551936302933425372",
-   "dist_km": 0.57,
-   "elev_m": 12,
-   "tempo": "2:29",
-   "data": "2026-11-01",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 2,
-   "tipo": "Run",
-   "segmento": "Subida de Alcanhões",
-   "url": "https://www.strava.com/segments/10888433",
-   "effort_url": "https://www.strava.com/segment_efforts/3551936302931167452",
-   "dist_km": 0.31,
-   "elev_m": 19,
-   "tempo": "1:32",
-   "data": "2026-11-01",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
    "posicao": 7,
    "tipo": "Run",
    "segmento": "Portas do Sol",
@@ -3096,7 +3082,7 @@
    "pais": "Portugal"
   },
   {
-   "posicao": 8,
+   "posicao": 7,
    "tipo": "Run",
    "segmento": "Estação à Polvora",
    "url": "https://www.strava.com/segments/10382253",
@@ -3264,7 +3250,7 @@
    "pais": "Portugal"
   },
   {
-   "posicao": 5,
+   "posicao": 4,
    "tipo": "Run",
    "segmento": "Vuela para abajo 🏃🏾‍♂️💨",
    "url": "https://www.strava.com/segments/22551783",
