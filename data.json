@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T14:36Z",
+ "gerado": "2026-12-07T17:23Z",
  "linhas": [
   {
    "posicao": 5,
@@ -223,6 +223,34 @@
    "data": "2026-03-25",
    "atleta": "Inês",
    "cidade": "Alcobaça",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Rua Serpa Pinto N-S",
+   "url": "https://www.strava.com/segments/7705837",
+   "effort_url": "https://www.strava.com/segment_efforts/3565062758885217288",
+   "dist_km": 0.36,
+   "elev_m": 1,
+   "tempo": "1:04",
+   "data": "2026-12-07",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Portas do Sol",
+   "url": "https://www.strava.com/segments/38054338",
+   "effort_url": "https://www.strava.com/segment_efforts/3564707971151669376",
+   "dist_km": 1.91,
+   "elev_m": 6,
+   "tempo": "6:44",
+   "data": "2026-12-06",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
    "pais": "Portugal"
   },
   {
@@ -2844,20 +2872,6 @@
    "pais": "Portugal"
   },
   {
-   "posicao": 7,
-   "tipo": "Run",
-   "segmento": "Portas do Sol",
-   "url": "https://www.strava.com/segments/38054338",
-   "effort_url": "https://www.strava.com/segment_efforts/3531346607186192984",
-   "dist_km": 1.91,
-   "elev_m": 6,
-   "tempo": "7:46",
-   "data": "2026-09-05",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
    "posicao": 3,
    "tipo": "Run",
    "segmento": "Ciclovia NS Fatima",
@@ -4314,7 +4328,7 @@
    "pais": "Portugal"
   },
   {
-   "posicao": 3,
+   "posicao": 2,
    "tipo": "Run",
    "segmento": "R. Gago Coutinho e Sacadura Cabral S-N (até Jardim da República)",
    "url": "https://www.strava.com/segments/33397933",
@@ -4440,7 +4454,7 @@
    "pais": "Portugal"
   },
   {
-   "posicao": 9,
+   "posicao": 8,
    "tipo": "Run",
    "segmento": "Volta ao Liceu (passando pela extremidades do Jardim de S, Bento)",
    "url": "https://www.strava.com/segments/33397925",
