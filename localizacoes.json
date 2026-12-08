@@ -227,8 +227,16 @@
   "cidade": "Funchal",
   "pais": "Portugal"
  },
+ "15673478": {
+  "cidade": "Santarém",
+  "pais": "Portugal"
+ },
  "16134729": {
   "cidade": "Óbidos",
+  "pais": "Portugal"
+ },
+ "16150300": {
+  "cidade": "Santarém",
   "pais": "Portugal"
  },
  "16487914": {
@@ -237,6 +245,10 @@
  },
  "16487944": {
   "cidade": "Matosinhos",
+  "pais": "Portugal"
+ },
+ "16552291": {
+  "cidade": "Santarém",
   "pais": "Portugal"
  },
  "16552309": {
@@ -436,6 +448,10 @@
   "pais": "Portugal"
  },
  "26412255": {
+  "cidade": "Santarém",
+  "pais": "Portugal"
+ },
+ "26412284": {
   "cidade": "Santarém",
   "pais": "Portugal"
  },

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T17:23Z",
+ "gerado": "2026-12-08T16:59Z",
  "linhas": [
   {
    "posicao": 5,
@@ -223,6 +223,20 @@
    "data": "2026-03-25",
    "atleta": "Inês",
    "cidade": "Alcobaça",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Loop Jardim de Cima",
+   "url": "https://www.strava.com/segments/16552291",
+   "effort_url": "https://www.strava.com/segment_efforts/3565366355120295438",
+   "dist_km": 3.25,
+   "elev_m": 24,
+   "tempo": "12:16",
+   "data": "2026-12-08",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
    "pais": "Portugal"
   },
   {
@@ -2853,6 +2867,48 @@
    "elev_m": 41,
    "tempo": "4:00",
    "data": "2024-07-13",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 2,
+   "tipo": "Run",
+   "segmento": "Trilho Salgueiro maia II",
+   "url": "https://www.strava.com/segments/16150300",
+   "effort_url": "https://www.strava.com/segment_efforts/3565366355119567374",
+   "dist_km": 0.39,
+   "elev_m": 17,
+   "tempo": "1:35",
+   "data": "2026-12-08",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 2,
+   "tipo": "Run",
+   "segmento": "Bang out the door",
+   "url": "https://www.strava.com/segments/15673478",
+   "effort_url": "https://www.strava.com/segment_efforts/3565366355119106574",
+   "dist_km": 0.32,
+   "elev_m": 12,
+   "tempo": "1:13",
+   "data": "2026-12-08",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 2,
+   "tipo": "Run",
+   "segmento": "Jorge Sena",
+   "url": "https://www.strava.com/segments/26412284",
+   "effort_url": "https://www.strava.com/segment_efforts/3565366355119784462",
+   "dist_km": 0.59,
+   "elev_m": 19,
+   "tempo": "2:22",
+   "data": "2026-12-08",
    "atleta": "Xeira",
    "cidade": "Santarém",
    "pais": "Portugal"
