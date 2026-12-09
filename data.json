@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T16:59Z",
+ "gerado": "2026-12-09T19:13Z",
  "linhas": [
   {
    "posicao": 5,
@@ -234,6 +234,20 @@
    "dist_km": 3.25,
    "elev_m": 24,
    "tempo": "12:16",
+   "data": "2026-12-08",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Bang out the door",
+   "url": "https://www.strava.com/segments/15673478",
+   "effort_url": "https://www.strava.com/segment_efforts/3565366355119106574",
+   "dist_km": 0.32,
+   "elev_m": 12,
+   "tempo": "1:13",
    "data": "2026-12-08",
    "atleta": "Xeira",
    "cidade": "Santarém",
@@ -2880,20 +2894,6 @@
    "dist_km": 0.39,
    "elev_m": 17,
    "tempo": "1:35",
-   "data": "2026-12-08",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 2,
-   "tipo": "Run",
-   "segmento": "Bang out the door",
-   "url": "https://www.strava.com/segments/15673478",
-   "effort_url": "https://www.strava.com/segment_efforts/3565366355119106574",
-   "dist_km": 0.32,
-   "elev_m": 12,
-   "tempo": "1:13",
    "data": "2026-12-08",
    "atleta": "Xeira",
    "cidade": "Santarém",
