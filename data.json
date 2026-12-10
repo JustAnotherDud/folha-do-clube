@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:13Z",
+ "gerado": "2026-12-10T21:08Z",
  "linhas": [
   {
    "posicao": 5,
@@ -223,6 +223,20 @@
    "data": "2026-03-25",
    "atleta": "Inês",
    "cidade": "Alcobaça",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Segmento R. Vicente Pereira Bento",
+   "url": "https://www.strava.com/segments/22296020",
+   "effort_url": "https://www.strava.com/segment_efforts/3566203733296197452",
+   "dist_km": 0.27,
+   "elev_m": 8,
+   "tempo": "0:39",
+   "data": "2026-12-10",
+   "atleta": "Xeira",
+   "cidade": "Oeiras",
    "pais": "Portugal"
   },
   {
@@ -3667,20 +3681,6 @@
    "data": "2025-06-04",
    "atleta": "Xeira",
    "cidade": "Sintra",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 2,
-   "tipo": "Run",
-   "segmento": "Segmento R. Vicente Pereira Bento",
-   "url": "https://www.strava.com/segments/22296020",
-   "effort_url": "https://www.strava.com/segment_efforts/3357452376377671886",
-   "dist_km": 0.27,
-   "elev_m": 8,
-   "tempo": "0:45",
-   "data": "2025-05-13",
-   "atleta": "Xeira",
-   "cidade": "Oeiras",
    "pais": "Portugal"
   },
   {
