@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T21:08Z",
+ "gerado": "2026-12-12T20:56Z",
  "linhas": [
   {
    "posicao": 5,
@@ -2057,6 +2057,20 @@
    "data": "2025-07-23",
    "atleta": "Xeira",
    "cidade": "Sintra",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Golf_Rampas_100M",
+   "url": "https://www.strava.com/segments/26227434",
+   "effort_url": "https://www.strava.com/segment_efforts/3382833387022687834",
+   "dist_km": 0.12,
+   "elev_m": 5,
+   "tempo": "0:18",
+   "data": "2025-07-22",
+   "atleta": "Xeira",
+   "cidade": "Oeiras",
    "pais": "Portugal"
   },
   {
