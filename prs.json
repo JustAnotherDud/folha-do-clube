@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T20:57Z",
+ "gerado": "2026-12-13T20:10Z",
  "atletas": {
   "Ana": {
    "400m": {
@@ -29,32 +29,32 @@
   },
   "Carolina": {
    "400m": {
-    "tempo": "1:36",
-    "url": "https://www.strava.com/activities/19185831862"
+    "tempo": "1:22",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "1/2 mile": {
-    "tempo": "3:30",
-    "url": "https://www.strava.com/activities/18163466127"
+    "tempo": "3:12",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "1K": {
-    "tempo": "4:22",
-    "url": "https://www.strava.com/activities/18163466127"
+    "tempo": "3:58",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "1 mile": {
-    "tempo": "7:24",
-    "url": "https://www.strava.com/activities/18163466127"
+    "tempo": "6:49",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "2 mile": {
-    "tempo": "15:24",
-    "url": "https://www.strava.com/activities/20437252460"
+    "tempo": "14:44",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "5K": {
-    "tempo": "23:57",
-    "url": "https://www.strava.com/activities/20437252460"
+    "tempo": "23:32",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "10K": {
-    "tempo": "49:58",
-    "url": "https://www.strava.com/activities/18163466127"
+    "tempo": "48:19",
+    "url": "https://www.strava.com/activities/21335651798"
    },
    "15K": {
     "tempo": "1:20:40",
@@ -131,8 +131,8 @@
     "url": "https://www.strava.com/activities/21192855067"
    },
    "1 mile": {
-    "tempo": "8:03",
-    "url": "https://www.strava.com/activities/18045270609"
+    "tempo": "8:02",
+    "url": "https://www.strava.com/activities/21335749736"
    },
    "2 mile": {
     "tempo": "16:40",
@@ -143,8 +143,8 @@
     "url": "https://www.strava.com/activities/17646332732"
    },
    "10K": {
-    "tempo": "54:04",
-    "url": "https://www.strava.com/activities/17646332732"
+    "tempo": "53:45",
+    "url": "https://www.strava.com/activities/21335749736"
    },
    "15K": {
     "tempo": "1:34:04",
