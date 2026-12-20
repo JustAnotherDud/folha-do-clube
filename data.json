@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T20:10Z",
+ "gerado": "2026-12-20T11:00Z",
  "linhas": [
   {
    "posicao": 5,
@@ -2939,6 +2939,62 @@
    "data": "2024-07-13",
    "atleta": "Xeira",
    "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 10,
+   "tipo": "Run",
+   "segmento": "Subida CMSeixal",
+   "url": "https://www.strava.com/segments/11009913",
+   "effort_url": "https://www.strava.com/segment_efforts/3569427331769336864",
+   "dist_km": 0.46,
+   "elev_m": 29,
+   "tempo": "1:55",
+   "data": "2026-12-19",
+   "atleta": "Xeira",
+   "cidade": "Seixal",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 9,
+   "tipo": "Run",
+   "segmento": "Lisbon Fresh Water Suply - Chicane",
+   "url": "https://www.strava.com/segments/10847781",
+   "effort_url": "https://www.strava.com/segment_efforts/3569427331768590368",
+   "dist_km": 1.91,
+   "elev_m": 10,
+   "tempo": "7:16",
+   "data": "2026-12-19",
+   "atleta": "Xeira",
+   "cidade": "Seixal",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 4,
+   "tipo": "Run",
+   "segmento": "Pq Ribeirinho - Medideira",
+   "url": "https://www.strava.com/segments/10847797",
+   "effort_url": "https://www.strava.com/segment_efforts/3569427331770175520",
+   "dist_km": 2.11,
+   "elev_m": 10,
+   "tempo": "8:01",
+   "data": "2026-12-19",
+   "atleta": "Xeira",
+   "cidade": "Seixal",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 6,
+   "tipo": "Run",
+   "segmento": "Descida CMS",
+   "url": "https://www.strava.com/segments/12359245",
+   "effort_url": "https://www.strava.com/segment_efforts/3569427331768636448",
+   "dist_km": 0.39,
+   "elev_m": 23,
+   "tempo": "1:21",
+   "data": "2026-12-19",
+   "atleta": "Xeira",
+   "cidade": "Seixal",
    "pais": "Portugal"
   },
   {
