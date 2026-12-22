@@ -71,10 +71,11 @@ def membros_clube(s):
             if m and nome:
                 aid = m.group(1)
                 atletas.setdefault(aid, ALCUNHAS.get(aid, nome.split()[0]))
-        if n == 1 and not atletas:   # diz o que veio, para se saber a causa
+        if n == 1 and not atletas:   # diz porquê, em vez de só "0 linhas"
+            get(s, f"{BASE}/dashboard")   # sai com "Sessão expirada" se mandar para o login
             titulo = soup.title.get_text(strip=True) if soup.title else "?"
-            sys.exit(f"0 membros. HTTP {r.status_code}, URL {r.url}, título {titulo!r}, "
-                     f"{len(r.text)} bytes, body class {soup.body.get('class') if soup.body else None}")
+            sys.exit(f"0 membros com sessão válida: a página do clube mudou. "
+                     f"HTTP {r.status_code}, URL {r.url}, título {titulo!r}")
         if len(atletas) == antes:    # página sem membros novos = fim
             break
         n += 1
