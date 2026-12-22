@@ -71,6 +71,10 @@ def membros_clube(s):
             if m and nome:
                 aid = m.group(1)
                 atletas.setdefault(aid, ALCUNHAS.get(aid, nome.split()[0]))
+        if n == 1 and not atletas:   # diz o que veio, para se saber a causa
+            titulo = soup.title.get_text(strip=True) if soup.title else "?"
+            sys.exit(f"0 membros. HTTP {r.status_code}, URL {r.url}, título {titulo!r}, "
+                     f"{len(r.text)} bytes, com sessão: {'logged-out' not in r.text}")
         if len(atletas) == antes:    # página sem membros novos = fim
             break
         n += 1
