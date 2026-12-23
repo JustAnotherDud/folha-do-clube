@@ -427,7 +427,7 @@ function corAtleta(n) {
 const fmtKm = x => x.toLocaleString("pt-PT", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 function trofeu(p) { return p === 1 ? "👑" : "🏆"; }
 const TIPOS = { "Run": "🏃🏻‍♂️", "Ride": "🚲", "Walk": "🚶‍♂️", "Trail Run": "🏔️" };
-function emojiTipo(t) { return TIPOS[t] ?? t; }
+function emojiTipo(t) { return TIPOS[t] ?? escHtml(t); }
 function dataPt(iso) {
   if (!iso) return "—";
   const [a, m, d] = iso.split("-");
@@ -566,7 +566,7 @@ function linhaHtml(l) {
         : escHtml(l.tempo)}</td>
       <td class="cidade" title="${escHtml(cidade)}">${escHtml(cidade)}</td>
       <td>${escHtml(l.pais || "—")}</td>
-      <td class="data">${dataPt(l.data)}</td>
+      <td class="data">${escHtml(dataPt(l.data))}</td>
     </tr>`;
 }
 

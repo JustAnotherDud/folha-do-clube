@@ -131,7 +131,7 @@ def localizar_segmentos(seg_ids):
             else:
                 cache[sid] = {"cidade": "", "pais": ""}
         except requests.RequestException:
-            cache[sid] = {"cidade": "", "pais": ""}
+            pass    # falha passageira: fora da cache, repete na próxima corrida
         novos += 1
         time.sleep(LOCAL_DELAY)
     if novos:

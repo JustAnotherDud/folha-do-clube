@@ -51,11 +51,21 @@ def parse_rows(html):
             "url": BASE + seg["href"],
             "effort_url": (BASE + effort["href"]) if effort else "",
             "dist_km": float(nowrap[0].replace(" km", "")) if nowrap else 0,
-            "elev_m": int((nowrap[1] if len(nowrap) > 1 else "0").replace(" m", "") or 0),
+            "elev_m": int((nowrap[1] if len(nowrap) > 1 else "0").replace(" m", "").replace(",", "") or 0),
             "tempo": normalizar_tempo(effort.get_text(strip=True)) if effort else "",
             "data": iso_date(tr.find("time").get_text(strip=True)) if tr.find("time") else "",
         })
     return rows
+
+
+def sem_repetidos(rows):
+    """Uma linha por segmento de um atleta (pode vir na lista KOM e na Top10): fica a melhor posição."""
+    por_seg = {}
+    for r in rows:
+        sid = extrair_seg_id(r["url"])
+        if sid not in por_seg or (r["posicao"] or 99) < (por_seg[sid]["posicao"] or 99):
+            por_seg[sid] = r
+    return list(por_seg.values())
 
 
 def membros_clube(s):
@@ -90,6 +100,7 @@ def main():
 
     linhas = []
     for athlete_id, nome in atletas:
+        do_atleta = []
         for top_tens in (False, True):
             n = 1
             while True:
@@ -100,10 +111,11 @@ def main():
                     break
                 for row in rows:
                     row["atleta"] = nome
-                linhas.extend(rows)
+                do_atleta.extend(rows)
                 print(f"  {nome} {'Top10' if top_tens else 'KOM'} pág {n}: {len(rows)}")
                 n += 1
                 time.sleep(PAGE_DELAY)
+        linhas.extend(sem_repetidos(do_atleta))
 
     if not linhas:
         sys.exit("0 linhas — estrutura da página mudou ou bloqueio anti-bot.")

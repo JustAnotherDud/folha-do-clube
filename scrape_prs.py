@@ -72,16 +72,17 @@ def parse_best_efforts(html):
 
 
 def actividades_flagged(s, act_ids):
-    """{act_id: bool}, com cache em flagged.json. Em erro de rede assume não flagged."""
+    """{act_id: bool}, com cache em flagged.json. Erro de rede, HTTP != 200 ou login: não flagged nesta corrida, sem cache."""
     cache = ler_cache("flagged.json")
     novos = 0
     for act in sorted(a for a in act_ids if a and a not in cache):
         try:
             r = s.get(f"{BASE}/activities/{act}", headers=HEADERS, timeout=30)
-            cache[act] = ("inset flagged error" in r.text
-                          or "This activity has been flagged" in r.text)
+            if r.status_code == 200 and "/login" not in r.url:
+                cache[act] = ("inset flagged error" in r.text
+                              or "This activity has been flagged" in r.text)
         except requests.RequestException:
-            cache[act] = False
+            pass
         novos += 1
         time.sleep(PAGE_DELAY)
     if novos:

@@ -242,8 +242,8 @@
    "exit": null,
    "flagged.json": "{\"9003\": false, \"8888\": true}",
    "localizacoes.json": {
-    "n": 34,
-    "sha": "04ca337b99bfd991"
+    "n": 30,
+    "sha": "f20d8b769f88fb08"
    },
    "pedidos": {
     "n": 22,
@@ -251,7 +251,7 @@
    },
    "stdout": {
     "n": 10,
-    "sha": "e50729c1f69b21f7"
+    "sha": "7795c95b5b1dce6a"
    }
   },
   "scrape:expira-leader": "Sessão expirada — renovar secret STRAVA_SESSION.",
@@ -260,7 +260,7 @@
   "scrape:vazio": "0 linhas — estrutura da página mudou ou bloqueio anti-bot.",
   "scrape_prs": {
    "exit": null,
-   "flagged.json": "{\n \"8888\": true,\n \"9001\": false,\n \"9002\": true,\n \"9003\": false,\n \"9004\": false,\n \"9005\": true\n}",
+   "flagged.json": "{\n \"8888\": true,\n \"9001\": false,\n \"9002\": true,\n \"9003\": false,\n \"9005\": true\n}",
    "localizacoes.json": "{\"1006\": {\"cidade\": \"Cache\", \"pais\": \"Portugal\"}, \"9999\": {\"cidade\": \"X\", \"pais\": \"Y\"}}",
    "pedidos": {
     "n": 10,
@@ -273,7 +273,7 @@
    "prs.json:gerado_formato": true,
    "stdout": {
     "n": 11,
-    "sha": "24a3e7e3f1c54c71"
+    "sha": "8941dadf79d625d5"
    }
   },
   "scrape_prs:expira-sidebar": "Sessão expirada — renovar secret STRAVA_SESSION.",
