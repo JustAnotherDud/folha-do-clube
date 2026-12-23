@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T14:48Z",
+ "gerado": "2026-12-23T12:33Z",
  "linhas": [
   {
    "posicao": 5,
@@ -223,6 +223,34 @@
    "data": "2026-03-25",
    "atleta": "Inês",
    "cidade": "Alcobaça",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Nacional 3 Up",
+   "url": "https://www.strava.com/segments/9429271",
+   "effort_url": "https://www.strava.com/segment_efforts/3570492283976614390",
+   "dist_km": 0.11,
+   "elev_m": 19,
+   "tempo": "0:25",
+   "data": "2026-12-22",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
+   "pais": "Portugal"
+  },
+  {
+   "posicao": 1,
+   "tipo": "Run",
+   "segmento": "Carreira de Tiro (N-S)",
+   "url": "https://www.strava.com/segments/38444426",
+   "effort_url": "https://www.strava.com/segment_efforts/3570492283977413110",
+   "dist_km": 0.91,
+   "elev_m": 4,
+   "tempo": "3:20",
+   "data": "2026-12-22",
+   "atleta": "Xeira",
+   "cidade": "Santarém",
    "pais": "Portugal"
   },
   {
@@ -2972,40 +3000,12 @@
   {
    "posicao": 3,
    "tipo": "Run",
-   "segmento": "Nacional 3 Up",
-   "url": "https://www.strava.com/segments/9429271",
-   "effort_url": "https://www.strava.com/segment_efforts/3570126109463887406",
-   "dist_km": 0.11,
-   "elev_m": 19,
-   "tempo": "0:28",
-   "data": "2026-12-21",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 3,
-   "tipo": "Run",
    "segmento": "Rua Pedro Cid Climb",
    "url": "https://www.strava.com/segments/3651465",
    "effort_url": "https://www.strava.com/segment_efforts/3570126109460729390",
    "dist_km": 1.05,
    "elev_m": 68,
    "tempo": "4:41",
-   "data": "2026-12-21",
-   "atleta": "Xeira",
-   "cidade": "Santarém",
-   "pais": "Portugal"
-  },
-  {
-   "posicao": 3,
-   "tipo": "Run",
-   "segmento": "Carreira de Tiro (N-S)",
-   "url": "https://www.strava.com/segments/38444426",
-   "effort_url": "https://www.strava.com/segment_efforts/3570126109464528430",
-   "dist_km": 0.91,
-   "elev_m": 4,
-   "tempo": "3:34",
    "data": "2026-12-21",
    "atleta": "Xeira",
    "cidade": "Santarém",
