@@ -56,6 +56,87 @@ def test_mesmo_segmento_em_kom_e_top10_da_uma_linha():
         assert [(r["url"][-1], r["posicao"]) for r in scrape.sem_repetidos(rows)] == [("1", 1), ("2", 5)]
 
 
+# ---------------------------------------------------------------- quedas
+
+def correr_com_anterior(monkeypatch, modulo, nome, chave, anterior, aceitar=None):
+    """Corre main() na sandbox com um JSON anterior; devolve (mensagem de saída, ficheiros iguais?)."""
+    monkeypatch.delenv("ACEITAR_QUEDAS", raising=False)
+    if aceitar:
+        monkeypatch.setenv("ACEITAR_QUEDAS", aceitar)
+    with harness.sandbox() as tmp:
+        (tmp / nome).write_text(json.dumps({"gerado": "x", chave: anterior}), encoding="utf-8")
+        antes = {p.name: p.read_bytes() for p in tmp.glob("*.json")}
+        saida = None
+        try:
+            importlib.import_module(modulo).main()
+        except SystemExit as e:
+            saida = str(e.code)
+        return saida, antes == {p.name: p.read_bytes() for p in tmp.glob("*.json")}
+
+
+def linhas_de(nome, n):
+    return [{"atleta": nome, "url": f"{harness.BASE}/segments/{5000 + i}"} for i in range(n)]
+
+
+def test_data_queda_para_sem_escrever(monkeypatch):
+    # Bruno é membro e o Strava falso não lhe dá linhas
+    saida, igual = correr_com_anterior(monkeypatch, "scrape", "data.json", "linhas", linhas_de("Bruno", 3))
+    assert "Bruno: 3 -> 0" in saida and "aceitar_quedas" in saida
+    assert igual
+
+
+@pytest.mark.parametrize("anterior,aceitar", [
+    (linhas_de("Saiu", 50), None),                                   # já não é membro
+    (linhas_de("Bruno", 3), "true"),                                 # override
+    (linhas_de("Bruno", 2), None),                                   # abaixo de 3
+    ([{"atleta": "Bruno", "url": "/segments/30832045"}] * 3, None),  # ignorados
+])
+def test_data_deixa_passar(monkeypatch, anterior, aceitar):
+    saida, _ = correr_com_anterior(monkeypatch, "scrape", "data.json", "linhas", anterior, aceitar)
+    assert saida is None
+
+
+def test_override_so_com_true(monkeypatch):
+    saida, igual = correr_com_anterior(monkeypatch, "scrape", "data.json", "linhas",
+                                       linhas_de("Bruno", 3), "false")
+    assert saida and igual
+
+
+@pytest.mark.parametrize("antes,depois,dispara", [
+    (2, 0, False), (3, 0, True), (9, 1, False), (10, 8, False), (10, 7, True),
+    (15, 12, False), (15, 11, True),
+])
+def test_limites_data(antes, depois, dispara):
+    with harness.sandbox():
+        assert importlib.import_module("scrape").queda_linhas(antes, depois) is dispara
+
+
+@pytest.mark.parametrize("antes,depois,dispara", [
+    (1, 0, True), (8, 4, False), (8, 3, True), (5, 3, False), (5, 2, True), (0, 0, False),
+])
+def test_limites_prs(antes, depois, dispara):
+    with harness.sandbox():
+        assert importlib.import_module("scrape_prs").queda_prs(antes, depois) is dispara
+
+
+def distancias(n):
+    return {f"d{i}": {"tempo": "1:00", "url": ""} for i in range(n)}
+
+
+@pytest.mark.parametrize("anterior,aceitar,dispara", [
+    ({"Ana": distancias(1)}, None, True),     # membro que vem sem nada
+    ({"Ana": distancias(1)}, "true", False),
+    ({"Saiu": distancias(9)}, None, False),
+    ({"Bruno": distancias(2)}, None, False),  # único effort é flagged: 1 bruto de 2 chega
+])
+def test_prs(monkeypatch, anterior, aceitar, dispara):
+    saida, igual = correr_com_anterior(monkeypatch, "scrape_prs", "prs.json", "atletas", anterior, aceitar)
+    if dispara:
+        assert "prs.json: queda suspeita (Ana: 1 -> 0)" in saida and igual
+    else:
+        assert saida is None
+
+
 def test_index_escapa_tipo_desconhecido():
     if not shutil.which("node"):
         pytest.skip("sem node")

@@ -9,10 +9,12 @@ Sai com erro se a sessão expirou.
 import re
 import sys
 import time
+from collections import Counter
 
 from bs4 import BeautifulSoup
 
-from comum import extrair_seg_id, get, gravar_saida, iso_date, localizar_segmentos, normalizar_tempo, sessao
+from comum import (extrair_seg_id, get, gravar_saida, iso_date, ler_cache, localizar_segmentos,
+                   normalizar_tempo, sessao, travar_quedas)
 
 CLUBE = "nozes"
 # alcunhas; quem não estiver aqui usa o primeiro nome do perfil
@@ -68,6 +70,11 @@ def sem_repetidos(rows):
     return list(por_seg.values())
 
 
+def queda_linhas(antes, depois):
+    """>= 3 linhas passam a 0, ou >= 10 perdem mais de 20 %. Perder um KOM é normal."""
+    return (antes >= 3 and depois == 0) or (antes >= 10 and (antes - depois) * 5 > antes)
+
+
 def membros_clube(s):
     """Lista (id, nome) dos membros do clube, com paginação."""
     atletas, n = {}, 1
@@ -119,6 +126,12 @@ def main():
 
     if not linhas:
         sys.exit("0 linhas — estrutura da página mudou ou bloqueio anti-bot.")
+
+    # sem os segmentos entretanto ignorados: saem de propósito
+    anteriores = [l for l in ler_cache("data.json").get("linhas", [])
+                  if extrair_seg_id(l["url"]) not in IGNORAR]
+    travar_quedas("data.json", Counter(a for a, _ in {(l["atleta"], l["url"]) for l in anteriores}),
+                  Counter(l["atleta"] for l in linhas), {n for _, n in atletas}, queda_linhas)
 
     ids = {extrair_seg_id(l["url"]) for l in linhas} - {None}
 

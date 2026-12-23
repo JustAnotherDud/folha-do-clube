@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 5 * * *"   # diário às 05:30 UTC
   workflow_dispatch:
+    inputs:
+      aceitar_quedas:
+        description: "Aceitar quedas grandes (só depois de confirmar que são reais)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,6 +16,8 @@ permissions:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    env:
+      ACEITAR_QUEDAS: ${{ inputs.aceitar_quedas || false }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

@@ -106,6 +106,24 @@ def gravar_saida(nome, chave, dados):
         json.dump({"gerado": gerado, chave: dados}, f, ensure_ascii=False, indent=1)
 
 
+def travar_quedas(ficheiro, antes, depois, membros, caiu):
+    """Sai, sem escrever, se um membro do clube perdeu demasiado face ao ficheiro atual.
+
+    antes/depois: {nome: contagem}. Quem já não é membro não conta. Queda real:
+    correr com ACEITAR_QUEDAS=true.
+    """
+    quedas = "; ".join(f"{n}: {a} -> {depois.get(n, 0)}" for n, a in sorted(antes.items())
+                       if n in membros and caiu(a, depois.get(n, 0)))
+    if not quedas:
+        return
+    texto = f"{ficheiro}: queda suspeita ({quedas})."
+    if os.environ.get("ACEITAR_QUEDAS", "").strip().lower() == "true":
+        print(f"aviso: {texto} Aceite (ACEITAR_QUEDAS).")
+        return
+    sys.exit(f"{texto} {ficheiro} não foi escrito. Se for real: Actions > actualizar dados > "
+             "Run workflow com aceitar_quedas ligado (local: ACEITAR_QUEDAS=true).")
+
+
 def localizar_segmentos(seg_ids):
     """{seg_id: {"cidade", "pais"}} para os ids pedidos, com cache em localizacoes.json.
 

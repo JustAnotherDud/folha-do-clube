@@ -30,6 +30,20 @@ starts it later) and on `workflow_dispatch`. It runs `scrape.py` and
 changed. So "actualizado" on the site shows the last real change, not the
 last run.
 
+Before writing, both scripts compare with the current file, per athlete still in
+the club, and exit with an error (file not written, nothing committed) on a
+suspicious drop:
+
+- `data.json`: 3 or more rows down to 0, or 10 or more rows losing more than 20%
+  (ignored segments don't count).
+- `prs.json`: had Best Efforts and now has none, or less than half the
+  distances (counted before dropping flagged activities).
+
+If the drop is real, run the workflow by hand with `aceitar_quedas` ticked
+(locally: `ACEITAR_QUEDAS=true`). It turns the check off for that run only.
+A `prs.json` abort also discards that run's `data.json`; the next run scrapes
+it again.
+
 To run by hand:
 
 ```

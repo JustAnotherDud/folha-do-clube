@@ -23,7 +23,8 @@ import time
 import requests
 from bs4 import BeautifulSoup
 
-from comum import HEADERS, get, gravar_cache, gravar_saida, ler_cache, normalizar_tempo, sessao
+from comum import (HEADERS, get, gravar_cache, gravar_saida, ler_cache, normalizar_tempo, sessao,
+                   travar_quedas)
 from scrape import BASE, PAGE_DELAY, membros_clube
 
 XHR_HEADERS = {**HEADERS, "X-Requested-With": "XMLHttpRequest",
@@ -71,6 +72,11 @@ def parse_best_efforts(html):
     return resultado
 
 
+def queda_prs(antes, depois):
+    """Tinha Best Efforts e vem sem nenhum, ou com menos de metade das distâncias."""
+    return antes > 0 and depois * 2 < antes
+
+
 def actividades_flagged(s, act_ids):
     """{act_id: bool}, com cache em flagged.json. Erro de rede, HTTP != 200 ou login: não flagged nesta corrida, sem cache."""
     cache = ler_cache("flagged.json")
@@ -108,6 +114,11 @@ def main():
         else:
             print(f"  {nome}: sem Best Efforts (não corre, perfil privado, ou sem corridas)")
         time.sleep(PAGE_DELAY)
+
+    # antes do filtro flagged: descartar um effort de propósito não é queda
+    anteriores = ler_cache("prs.json").get("atletas", {})
+    travar_quedas("prs.json", {n: len(e) for n, e in anteriores.items()},
+                  {n: len(e) for n, e in brutos.items()}, {n for _, n in atletas}, queda_prs)
 
     # descartar efforts de actividades flagged (GPS bugado -> tempos impossíveis)
     todas_act = {e["act"] for efs in brutos.values() for e in efs.values()}
