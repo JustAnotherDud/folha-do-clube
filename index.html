@@ -263,15 +263,44 @@
   .panel { display: none; }
   .panel.active { display: block; }
   .panel-meta { color: var(--suave); font-size: 12px; margin: 0 0 12px; }
+  .tab .curto, #f-ordem { display: none; }
+  /* telemóvel: separadores que cabem e cada KOM em duas linhas, sem scroll para o lado */
+  @media (max-width: 600px) {
+    .tabs { gap: 0; }
+    .tab { flex: 1; padding-left: 4px; padding-right: 4px; }
+    .tab .longo { display: none; }
+    .tab .curto { display: inline; }
+    #f-ordem { display: block; }
+    #ranking th, #ranking td { padding-left: 8px; padding-right: 8px; }
+    #tabela, #tabela tbody { display: block; width: 100%; min-width: 0; }
+    #tabela thead { display: none; }
+    #tabela tbody tr:not(.grupo-cabecalho) {
+      display: grid; grid-template-columns: 30px auto auto auto 1fr auto;
+      column-gap: 8px; align-items: baseline; padding: 9px 10px;
+      border-bottom: 1px solid var(--grelha);
+    }
+    #tabela tbody tr.grupo-cabecalho, #tabela tr.grupo-cabecalho td { display: block; }
+    #tabela tbody tr:not(.grupo-cabecalho) td { border: 0; padding: 0; background: none; box-shadow: none; white-space: nowrap; }
+    #tabela td.pos { grid-area: 1 / 1; text-align: center; font-weight: 700; font-size: 16px; }
+    #tabela td.trofeu { grid-area: 2 / 1; text-align: center; font-size: 12px; }
+    #tabela td.seg { grid-area: 1 / 2 / 2 / 6; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+    #tabela td.tempo { grid-area: 1 / 6; font-size: 16px; font-weight: 700; text-align: right; }
+    #tabela tbody tr td.atleta { grid-area: 2 / 2; font-size: 12px; color: var(--cor); }
+    #tabela td.dist { grid-area: 2 / 3; }
+    #tabela td.ritmo { grid-area: 2 / 4; }
+    #tabela td.data { grid-area: 2 / 6; text-align: right; }
+    #tabela td.dist, #tabela td.ritmo, #tabela td.data { font-size: 12px; color: var(--suave); }
+    #tabela td.tipo, #tabela td.cidade, #tabela td.pais { display: none; }
+  }
 </style>
 </head>
 <body>
 <h1>🍁 Folha do Clube</h1>
 
 <nav class="tabs" id="tabs">
-  <button class="tab active" data-tab="koms">KOMs &amp; Top10s</button>
-  <button class="tab" data-tab="best-efforts">Best Efforts 🏃</button>
-  <button class="tab" data-tab="squadrats">Squadrats 🗺️</button>
+  <button class="tab active" data-tab="koms"><span class="longo">KOMs &amp; Top10s</span><span class="curto">KOMs</span></button>
+  <button class="tab" data-tab="best-efforts"><span class="longo">Best Efforts 🏃</span><span class="curto">Best Efforts</span></button>
+  <button class="tab" data-tab="squadrats"><span class="longo">Squadrats 🗺️</span><span class="curto">Squadrats</span></button>
 </nav>
 
 <section class="panel active" id="tab-koms">
@@ -298,6 +327,11 @@
       <option value="top">Só 🏆 (2–10)</option>
     </select>
     <input id="f-busca" type="search" placeholder="Procurar segmento…">
+    <select id="f-ordem" aria-label="Ordenar">
+      <option value="data">Mais recentes</option>
+      <option value="posicao">Melhor posição</option>
+      <option value="dist_km">Mais curtos</option>
+    </select>
     <label class="toggle">
       <input id="f-multi" type="checkbox"> ≥2 membros no segmento
     </label>
@@ -555,17 +589,17 @@ function linhaHtml(l) {
   return `
     <tr>
       <td class="atleta" style="--cor:${corAtleta(l.atleta)}">${escHtml(l.atleta)}</td>
-      <td class="c">${l.posicao}</td>
+      <td class="c pos">${l.posicao}</td>
       <td class="c trofeu">${trofeu(l.posicao)}</td>
-      <td class="c">${emojiTipo(l.tipo)}</td>
+      <td class="c tipo">${emojiTipo(l.tipo)}</td>
       <td class="seg"><a href="${escHtml(l.url)}" target="_blank" rel="noopener">${escHtml(l.segmento)}</a></td>
-      <td class="num">${fmtKm(l.dist_km)} km</td>
+      <td class="num dist">${fmtKm(l.dist_km)} km</td>
       <td class="num ritmo">${formatarRitmo(l)}</td>
       <td class="num tempo">${l.effort_url
         ? `<a href="${escHtml(l.effort_url)}" target="_blank" rel="noopener">${escHtml(l.tempo)}</a>`
         : escHtml(l.tempo)}</td>
       <td class="cidade" title="${escHtml(cidade)}">${escHtml(cidade)}</td>
-      <td>${escHtml(l.pais || "—")}</td>
+      <td class="pais">${escHtml(l.pais || "—")}</td>
       <td class="data">${escHtml(dataPt(l.data))}</td>
     </tr>`;
 }
@@ -657,6 +691,11 @@ document.querySelectorAll("#tabela th[data-k]").forEach(th =>
   }));
 document.querySelectorAll(".filtros select, .filtros input").forEach(el =>
   el.addEventListener("input", render));
+
+document.getElementById("f-ordem").addEventListener("change", e => {
+  ordem = { k: e.target.value, asc: e.target.value !== "data" };
+  render();
+});
 
 const CORES_URL = "https://raw.githubusercontent.com/JustAnotherDud/squadrats-club/main/data/membros_cores.json";
 const cores = fetch(CORES_URL, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null)

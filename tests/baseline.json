@@ -2,44 +2,44 @@
  "estilos": {
   "linux-chromium": {
    "best-efforts estilos": {
-    "n": 5196,
-    "sha": "b0d2aed0bb2ef6be"
+    "n": 5206,
+    "sha": "179dced59df23148"
    },
    "falha sem-cores estilos": {
-    "n": 5203,
-    "sha": "e32e6cac976a2d44"
+    "n": 5213,
+    "sha": "f1425634a5bf03f8"
    },
    "falha sem-data estilos": {
-    "n": 628,
-    "sha": "75f74446c2a834b8"
+    "n": 638,
+    "sha": "84af93ac27204a82"
    },
    "falha sem-ganhos estilos": {
-    "n": 5148,
-    "sha": "2a2e9f9f2b9847ad"
+    "n": 5158,
+    "sha": "32bb910abaeb0c29"
    },
    "falha sem-prs estilos": {
-    "n": 4990,
-    "sha": "f61bbd15a684f759"
+    "n": 5000,
+    "sha": "3cba7fc798c76599"
    },
    "falha sem-squadrats estilos": {
-    "n": 4948,
-    "sha": "a614af0b3c8066f2"
+    "n": 4958,
+    "sha": "85c41a9abe31aa63"
    },
    "inicial estilos": {
-    "n": 5196,
-    "sha": "b84e0509a643d715"
+    "n": 5206,
+    "sha": "292ce4afd8ede25c"
    },
    "mobile estilos": {
-    "n": 5196,
-    "sha": "039ff57f46fa8504"
+    "n": 5206,
+    "sha": "c69da21745c1d3de"
    },
    "multi estilos": {
-    "n": 1468,
-    "sha": "c25647e69c7ee78b"
+    "n": 1478,
+    "sha": "b99e0a1e728d42f0"
    },
    "squadrats estilos": {
-    "n": 5203,
-    "sha": "5f1977577182dbcd"
+    "n": 5213,
+    "sha": "b29d6a1ef02c9a13"
    }
   },
   "win32-msedge": {
@@ -352,11 +352,11 @@
   },
   "best-efforts #tabela": {
    "n": 4202,
-   "sha": "2c2db971bdce500a"
+   "sha": "c8f3346f69ccb3a3"
   },
   "best-efforts #tabs": {
    "n": 5,
-   "sha": "ce549c4bcb241c9c"
+   "sha": "469d9c7ca2bcd32c"
   },
   "best-efforts hash": "#best-efforts",
   "best-efforts paineis": [
@@ -438,11 +438,11 @@
   },
   "falha sem-cores #tabela": {
    "n": 4202,
-   "sha": "3aeb258ec3d54c4a"
+   "sha": "0124afca2bcd27c3"
   },
   "falha sem-cores #tabs": {
    "n": 5,
-   "sha": "6714bb128399febe"
+   "sha": "8ede8e9888676dee"
   },
   "falha sem-cores consola": [
    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
@@ -493,7 +493,7 @@
   },
   "falha sem-data #tabs": {
    "n": 5,
-   "sha": "6714bb128399febe"
+   "sha": "8ede8e9888676dee"
   },
   "falha sem-data consola": [
    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
@@ -553,11 +553,11 @@
   },
   "falha sem-ganhos #tabela": {
    "n": 4202,
-   "sha": "de60b5ef1d444883"
+   "sha": "2ef912cf8a426677"
   },
   "falha sem-ganhos #tabs": {
    "n": 5,
-   "sha": "6714bb128399febe"
+   "sha": "8ede8e9888676dee"
   },
   "falha sem-ganhos consola": [
    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
@@ -613,11 +613,11 @@
   },
   "falha sem-prs #tabela": {
    "n": 4202,
-   "sha": "de60b5ef1d444883"
+   "sha": "2ef912cf8a426677"
   },
   "falha sem-prs #tabs": {
    "n": 5,
-   "sha": "6714bb128399febe"
+   "sha": "8ede8e9888676dee"
   },
   "falha sem-prs consola": [
    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
@@ -673,11 +673,11 @@
   "falha sem-squadrats #squadrats-podio": "<div class=\"podio\" id=\"squadrats-podio\"></div>",
   "falha sem-squadrats #tabela": {
    "n": 4202,
-   "sha": "de60b5ef1d444883"
+   "sha": "2ef912cf8a426677"
   },
   "falha sem-squadrats #tabs": {
    "n": 5,
-   "sha": "6714bb128399febe"
+   "sha": "8ede8e9888676dee"
   },
   "falha sem-squadrats consola": [
    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
@@ -690,155 +690,155 @@
   ],
   "filtro #f-cidade=": {
    "n": 4187,
-   "sha": "17fba1e2c67f9a28"
+   "sha": "97388f088efe064c"
   },
   "filtro #f-cidade=Alcobaça": {
    "n": 14,
-   "sha": "c4f82eaf967cd942"
+   "sha": "563d4c13fc6e7b20"
   },
   "filtro #f-cidade=Almada": {
    "n": 14,
-   "sha": "1e0ffed0de2c4668"
+   "sha": "b229724500f359f9"
   },
   "filtro #f-cidade=Almeirim": {
    "n": 79,
-   "sha": "19ebd645aecc6847"
+   "sha": "4bba9c047443223a"
   },
   "filtro #f-cidade=Alpiarça": {
    "n": 14,
-   "sha": "9a50e98c0bafe6e7"
+   "sha": "fdddd89148d953e8"
   },
   "filtro #f-cidade=Caldas da Rainha": {
    "n": 27,
-   "sha": "fd8fed66d5129063"
+   "sha": "85613ed1540dda99"
   },
   "filtro #f-cidade=Cartaxo": {
    "n": 27,
-   "sha": "6f6994c2587ec64e"
+   "sha": "528ebe18aa93fa22"
   },
   "filtro #f-cidade=Cascais": {
    "n": 14,
-   "sha": "851de45b07a27eb6"
+   "sha": "01976a3e334c6ee4"
   },
   "filtro #f-cidade=Funchal": {
    "n": 105,
-   "sha": "a682edff992def28"
+   "sha": "2414494d84f7ee18"
   },
   "filtro #f-cidade=Guimarães": {
    "n": 27,
-   "sha": "e90764da74beff57"
+   "sha": "a920e6e4d4957abb"
   },
   "filtro #f-cidade=Lisbon": {
    "n": 235,
-   "sha": "22343f26504083fe"
+   "sha": "2bb3f094fe8bedfe"
   },
   "filtro #f-cidade=Maia": {
    "n": 27,
-   "sha": "931745d2ec5b31a5"
+   "sha": "075580c01e46a531"
   },
   "filtro #f-cidade=Matosinhos": {
    "n": 14,
-   "sha": "346dfc71c05e5688"
+   "sha": "e7e37c063d5443bf"
   },
   "filtro #f-cidade=Mondim de Basto": {
    "n": 40,
-   "sha": "be7ac97d34fc3ca0"
+   "sha": "2e345124311a6711"
   },
   "filtro #f-cidade=Mérida": {
    "n": 14,
-   "sha": "8f2625c31abf314c"
+   "sha": "c6699bc24e5c9540"
   },
   "filtro #f-cidade=Oeiras": {
    "n": 885,
-   "sha": "69b355e18babced1"
+   "sha": "515d6b8859ed360a"
   },
   "filtro #f-cidade=Oleiros": {
    "n": 14,
-   "sha": "6ea296ffe60c9e39"
+   "sha": "bae2c8a48194b8fb"
   },
   "filtro #f-cidade=Rio Maior": {
    "n": 274,
-   "sha": "2aaf0207857fbfb1"
+   "sha": "6ea54ab380cda597"
   },
   "filtro #f-cidade=Santarém": {
    "n": 1405,
-   "sha": "7dea0bcfdb07bcea"
+   "sha": "6c94332fb3bf9716"
   },
   "filtro #f-cidade=Sintra": {
    "n": 859,
-   "sha": "3b7653131c4352f0"
+   "sha": "7a2f97589bb0bdd6"
   },
   "filtro #f-cidade=Toledo": {
    "n": 14,
-   "sha": "1aeec6710a3f086f"
+   "sha": "fa6b2352775d3db8"
   },
   "filtro #f-cidade=Uccle - Ukkel": {
    "n": 14,
-   "sha": "7cf0029b40612484"
+   "sha": "d942d6826653b5a4"
   },
   "filtro #f-cidade=Valencia": {
    "n": 14,
-   "sha": "f29ec90d4cba1e73"
+   "sha": "b18e6c0d6c93a74d"
   },
   "filtro #f-cidade=Vila Franca de Xira": {
    "n": 27,
-   "sha": "0a1a41f235f742a5"
+   "sha": "35928f1cdc4eefdb"
   },
   "filtro #f-cidade=Óbidos": {
    "n": 53,
-   "sha": "e1d04f6161ea8e83"
+   "sha": "72ca25a0611282fa"
   },
   "filtro #f-pais=": {
    "n": 4187,
-   "sha": "17fba1e2c67f9a28"
+   "sha": "97388f088efe064c"
   },
   "filtro #f-pais=Belgium": {
    "n": 14,
-   "sha": "7cf0029b40612484"
+   "sha": "d942d6826653b5a4"
   },
   "filtro #f-pais=Portugal": {
    "n": 4135,
-   "sha": "f3ecb0c4db0c979b"
+   "sha": "b8e0043cf35442dd"
   },
   "filtro #f-pais=Spain": {
    "n": 40,
-   "sha": "a5fba263e81d0a11"
+   "sha": "e94d7f2b8833721d"
   },
   "filtro #f-tipo=": {
    "n": 4187,
-   "sha": "17fba1e2c67f9a28"
+   "sha": "97388f088efe064c"
   },
   "filtro #f-tipo=Ride": {
    "n": 131,
-   "sha": "6cfda29bd7f95633"
+   "sha": "699d558abf81e1ed"
   },
   "filtro #f-tipo=Run": {
    "n": 4018,
-   "sha": "fee4bcc2284b27c2"
+   "sha": "cb840e211ad1ab82"
   },
   "filtro #f-tipo=Trail Run": {
    "n": 27,
-   "sha": "aa7961b72d8ff9b1"
+   "sha": "d3f2a659c6d4fbeb"
   },
   "filtro #f-tipo=Walk": {
    "n": 14,
-   "sha": "975ed939dcff0da6"
+   "sha": "4cfaf6fbaefcebb5"
   },
   "filtro #f-trofeu=": {
    "n": 4187,
-   "sha": "17fba1e2c67f9a28"
+   "sha": "97388f088efe064c"
   },
   "filtro #f-trofeu=kom": {
    "n": 2536,
-   "sha": "1898918076a27a69"
+   "sha": "b4cd106c7e1bd858"
   },
   "filtro #f-trofeu=top": {
    "n": 1652,
-   "sha": "9bb00dcca203929c"
+   "sha": "4cc4baeed6048689"
   },
   "filtro busca=a": {
    "n": 3914,
-   "sha": "d01f7fac6a5ff959"
+   "sha": "4fe14d9bfa840eb1"
   },
   "ganhos: colunas só com membros com ganhos": [
    "Dia",
@@ -898,11 +898,11 @@
   },
   "inicial #tabela": {
    "n": 4202,
-   "sha": "de60b5ef1d444883"
+   "sha": "2ef912cf8a426677"
   },
   "inicial #tabs": {
    "n": 5,
-   "sha": "2a200a048641be7c"
+   "sha": "3288583f1e4ad0cf"
   },
   "inicial hash": "",
   "inicial paineis": [
@@ -986,11 +986,11 @@
   },
   "mobile #tabela": {
    "n": 4202,
-   "sha": "de60b5ef1d444883"
+   "sha": "2ef912cf8a426677"
   },
   "mobile #tabs": {
    "n": 5,
-   "sha": "2a200a048641be7c"
+   "sha": "3288583f1e4ad0cf"
   },
   "mobile hash": "",
   "mobile paineis": [
@@ -1046,15 +1046,15 @@
   },
   "multi #tabela": {
    "n": 770,
-   "sha": "15dd2f5fbead48b5"
+   "sha": "0fdcc25ce20e3c9c"
   },
   "multi #tabs": {
    "n": 5,
-   "sha": "2a200a048641be7c"
+   "sha": "3288583f1e4ad0cf"
   },
   "multi apos-clique #tabela": {
    "n": 770,
-   "sha": "a47add11b67946a6"
+   "sha": "524eb36c47733252"
   },
   "multi hash": "",
   "multi paineis": [
@@ -1064,47 +1064,47 @@
   ],
   "ordem atleta asc #tabela": {
    "n": 4202,
-   "sha": "0f5a803d6501675b"
+   "sha": "b312b4919fe86c14"
   },
   "ordem cidade asc #tabela": {
    "n": 4202,
-   "sha": "03733843035332f5"
+   "sha": "23f866eecc6ae362"
   },
   "ordem data asc #tabela": {
    "n": 4202,
-   "sha": "5767d5c4a54c0d5d"
+   "sha": "2617d7bdb3cb3eef"
   },
   "ordem data desc #tabela": {
    "n": 4202,
-   "sha": "fc4a7aff6d10644a"
+   "sha": "07a2208eab6a0038"
   },
   "ordem dist_km asc #tabela": {
    "n": 4202,
-   "sha": "b653b699d5443168"
+   "sha": "789e286f0a781f6b"
   },
   "ordem pais asc #tabela": {
    "n": 4202,
-   "sha": "eace1d548900c36d"
+   "sha": "c107bfd0aec38384"
   },
   "ordem posicao asc #tabela": {
    "n": 4202,
-   "sha": "64d7bb055a0e5c9d"
+   "sha": "01ab28d429112168"
   },
   "ordem segmento asc #tabela": {
    "n": 4202,
-   "sha": "3594247c30363f70"
+   "sha": "d430073e41d7127a"
   },
   "ordem tempo asc #tabela": {
    "n": 4202,
-   "sha": "5127edd96ce248fc"
+   "sha": "f75837fc00d78978"
   },
   "ordem tipo asc #tabela": {
    "n": 4202,
-   "sha": "9c4a1683a698f7d6"
+   "sha": "f80310a02ffc27fe"
   },
   "ordem vel_kmh asc #tabela": {
    "n": 4202,
-   "sha": "85ae9bfcbd8a8bcc"
+   "sha": "de1d7dae8296d73b"
   },
   "pill ": {
    "n": 1,
@@ -1173,11 +1173,11 @@
   },
   "squadrats #tabela": {
    "n": 4202,
-   "sha": "2c2db971bdce500a"
+   "sha": "c8f3346f69ccb3a3"
   },
   "squadrats #tabs": {
    "n": 5,
-   "sha": "6714bb128399febe"
+   "sha": "8ede8e9888676dee"
   },
   "squadrats hash": "#squadrats",
   "squadrats paineis": [
